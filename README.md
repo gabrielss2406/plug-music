@@ -39,4 +39,4 @@ Testes: `npm test`; tipagem: `npm run typecheck`; build: `npm run build`; instal
 O objetivo deste ZIP é servir como **base executável e extensível**, não declarar finalizadas funcionalidades ainda ausentes.
 
 ## Build do instalador (binários embutidos)
-`resources/bin/` não vai para o git (ffmpeg passa de 100 MB). Antes de `npm run dist:win`, coloque ali `yt-dlp.exe`, `ffmpeg.exe` e `ffprobe.exe`. O instalador pronto fica nas Releases do GitHub.
+`resources/bin/` não vai para o git (ffmpeg passa de 100 MB). Antes de `npm run dist:win`, coloque ali `yt-dlp.exe`, `deno.exe`, `ffmpeg.exe` e `ffprobe.exe`. Use sempre o `yt-dlp.exe` mais recente (mínimo 2026.11.23): versões antigas e a falta do Deno causam `HTTP Error 403` nos downloads. O instalador pronto fica nas Releases do GitHub.
